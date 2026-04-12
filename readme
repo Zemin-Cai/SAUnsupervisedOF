@@ -1,4 +1,13 @@
-## SAUnsupervisedOF
-The source code for the shape-aware unsupervised optical flow estimation project.
+# SAU Unraft
 
-We are committed to making our source code publicly available and anticipate releasing it along with the manuscript information soon.
+## Acknowledgements
+
+This work builds upon the following excellent research projects:
+
+- **Brightflow**: [GitHub](https://github.com/CEA-LIST/BrightFlow)
+- **SEARAFT**: [GitHub](https://github.com/princeton-vl/SEA-RAFT)
+- **ConvNeXt-V2**: [GitHub](https://github.com/facebookresearch/ConvNeXt-V2)
+
+We sincerely thank the authors for their valuable contributions to the community.
+To run the training process, please use train.py.
+You can edit the training setting in utils\argument_parser.py
