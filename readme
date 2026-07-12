@@ -1,13 +1,23 @@
 # SAU Unraft
 
-## Acknowledgements
-
-This work builds upon the following excellent research projects:
-
+## Acknowledgements  
+This work builds upon the following excellent research projects:  
 - **Brightflow**: [GitHub](https://github.com/CEA-LIST/BrightFlow)
 - **SEARAFT**: [GitHub](https://github.com/princeton-vl/SEA-RAFT)
-- **ConvNeXt-V2**: [GitHub](https://github.com/facebookresearch/ConvNeXt-V2)
-
+- **ConvNeXt-V2**: [GitHub](https://github.com/facebookresearch/ConvNeXt-V2)  
 We sincerely thank the authors for their valuable contributions to the community.
 To run the training process, please use train.py.
 You can edit the training setting in utils\argument_parser.py
+
+## Contact
+Issues, comments and questions, please contact Zemin Cai([zmcai@stu.edu.cn](mailto:zmcai@stu.edu.cn))  
+Any scientific work that makes use of our code, Please appropriately mention this in the text and cite our paper In PR(see below).  
+@article{ZHOU2026PR, 
+title = {Shape-aware unsupervised optical flow via multi-scale recurrent refinement and texture-aware loss},  
+journal = {Pattern Recognition},  
+pages = {114425},  
+year = {2026},  
+doi = {https://doi.org/10.1016/j.patcog.2026.114425},  
+author = {Ziyang Zhou and Zemin Cai and Guanhong Huang and Jian-huang Lai and Dagang Zheng}  
+}
+
